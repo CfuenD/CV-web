@@ -1,0 +1,108 @@
+/*Estilos generales*/
+
+body {
+    padding-top: 80px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f1f3f5;
+    color: #212529;
+}
+
+html {
+    scroll-padding-top: 90px;
+    scroll-behavior: smooth;
+}
+
+/*Contenedor Principal*/
+
+.container {
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/*Header*/
+
+.profile-img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #dee2e6;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 5px;
+}
+
+/*Titulos de sección*/
+
+section h2 {
+    scroll-margin-top: 60px;
+    font-size: 1.5rem;
+    margin-top: 30px;
+    color: #2c3e50;
+    border-bottom-color: #dee2e6;
+}
+
+/*Listas*/
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/*Experiencia Profesional*/
+
+article {
+    margin-bottom: 20px;
+}
+
+article h3 {
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+/* Modo oscuro */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #eaeaea;
+}
+
+body.dark-mode .container {
+    background-color: #1e1e1e;
+}
+
+body.dark-mode section h2 {
+    color: #eaeaea;
+}
+
+body.dark-mode a {
+    color: #9ecbff;
+}
+
+body.dark-mode .navbar {
+    background-color: #1e1e1e !important;
+}
+
+/* Animaciones al hacer scroll*/
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
