@@ -1,20 +1,49 @@
-# Proyecto Front-End
+# Currículum Vitae Web – Cristopher Fuentes
 
-Este proyecto corresponde al Aprendizaje Esperado N°7 del módulo de Desarrollo Front-End.
-El objetivo es aplicar control de versiones utilizando Git y GitHub, simulando un flujo de trabajo colaborativo.
+Este proyecto corresponde al desarrollo de un **Currículum Vitae interactivo en formato web**, realizado como parte del módulo de **Front-End (HTML, CSS, JavaScript y Bootstrap)**.
 
-## Funcionalidades implementadas
-- Estructura base del proyecto con archivo index.html.
-- Implementación de una barra de navegación básica en el sitio.
-- Implementación de un footer básico como mejora visual.
+El objetivo es presentar un CV profesional, ordenado y responsive, incorporando interactividad y buenas prácticas de desarrollo.
 
-## Ramas utilizadas
-- **master**: rama principal del proyecto.
-- **feature/navbar**: rama utilizada para agregar la barra de navegación.
-- **feature/footer**: rama utilizada para simular un Pull Request y flujo de revisión en GitHub.
+---
 
-## Flujo de trabajo
-- Creación de ramas de funcionalidad.
-- Realización de commits por funcionalidad.
-- Push de ramas al repositorio remoto.
-- Creación, revisión y aceptación de Pull Requests en GitHub.
+## Tecnologías utilizadas
+
+- **HTML**
+  - Estructura semántica del contenido.
+- **CSS**
+  - Estilos personalizados.
+  - Modo claro / oscuro.
+  - Animaciones al hacer scroll.
+- **Bootstrap**
+  - Diseño responsive.
+  - Navbar fija para navegación interna.
+- **JavaScript**
+  - Interactividad (mostrar/ocultar secciones).
+  - Cambio de tema claro / oscuro.
+  - Animaciones al desplazarse por las secciones.
+
+---
+
+## Funcionalidades principales
+
+- Navbar fija con navegación interna entre secciones.
+- Scroll suave entre secciones.
+- Modo claro / oscuro activado desde la navbar.
+- Animaciones suaves al hacer scroll.
+- Diseño responsive adaptable a distintos dispositivos.
+- Código organizado y separado por responsabilidades.
+
+---
+## Proyecto en vivo
+
+**CV publicado en GitHub Pages:**  
+https://github.com/CfuenD/CV-web.git
+
+---
+
+## Autor
+
+**Cristopher Fuentes Devia**  
+Estudiante de Desarrollo Full Stack Python  
+GitHub: https://github.com/CfuenD
+
